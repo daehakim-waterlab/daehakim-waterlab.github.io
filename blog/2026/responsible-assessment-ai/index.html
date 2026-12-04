@@ -1,0 +1,761 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> If AI can write the report, what does a grade measure? Responsible assessment in the AI era | Hydroclimate Lab </title> <meta name="author" content="Daeha Kim"> <meta name="description" content="A Stanford Accelerator for Learning and ETS white paper argues that assessment must move from single test events and finished products toward continuous evidence of how people learn, with AI used carefully and humans kept responsible for decisions."> <meta name="keywords" content="hydrology, water resources, civil engineering, Jeonbuk National University, Daeha Kim"> <meta property="og:site_name" content="Hydroclimate Lab"> <meta property="og:type" content="article"> <meta property="og:title" content="Hydroclimate Lab | If AI can write the report, what does a grade measure? Responsible assessment in the AI era"> <meta property="og:url" content="https://hydroclimatol.com/blog/2026/responsible-assessment-ai/"> <meta property="og:description" content="A Stanford Accelerator for Learning and ETS white paper argues that assessment must move from single test events and finished products toward continuous evidence of how people learn, with AI used carefully and humans kept responsible for decisions."> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="If AI can write the report, what does a grade measure? Responsible assessment in the AI era"> <meta name="twitter:description" content="A Stanford Accelerator for Learning and ETS white paper argues that assessment must move from single test events and finished products toward continuous evidence of how people learn, with AI used carefully and humans kept responsible for decisions."> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.png?v=2a917d71d3f5dc803c831fcb82f1cf37"> <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=92e8b0878466f92fd2b5c76a80695d6c"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://hydroclimatol.com/blog/2026/responsible-assessment-ai/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand" href="/"> <img class="brand-logo" src="/assets/img/logo/hydroclimate-lab.webp" alt="Hydroclimate Lab" width="117" height="38"> </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item "> <a class="nav-link" href="/people/">People </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">Publications </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/publications/journal-articles/">Peer-reviewed Journal Articles</a> <a class="dropdown-item " href="/publications/book-chapters/">Book Chapters</a> <a class="dropdown-item " href="/publications/technical-reports/">Technical Reports</a> </div> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">Projects </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">Teaching </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/water-history/">A Brief History of Fluid Mechanics and Water Sciences</a> <a class="dropdown-item " href="/teaching/engineering-hydrology/">Engineering Hydrology</a> <a class="dropdown-item " href="/teaching/hydraulics/">Hydraulics</a> <a class="dropdown-item " href="/teaching/physical-hydrology/">Physical Hydrology</a> <a class="dropdown-item " href="/teaching/statistical-hydrology/">Statistical Hydrology</a> <a class="dropdown-item " href="/teaching/bayesian-data-analysis/">Bayesian Data Analysis</a> <a class="dropdown-item " href="/teaching/terrestrial-hydrometeorology/">Terrestrial Hydrometeorology</a> <a class="dropdown-item " href="/teaching/earth-system-science/">Earth System Science</a> <a class="dropdown-item " href="/teaching/urban-science/">Urban Science</a> </div> </li> <li class="nav-item active"> <a class="nav-link" href="/blog/">Blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/join/">Join us </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">If AI can write the report, what does a grade measure? Responsible assessment in the AI era</h1> <p class="post-meta"> Created on December 05, 2026 </p> <p class="post-tags"> <a href="/blog/2026"> <i class="fa-solid fa-calendar fa-sm"></i> 2026 </a>   ·   <a href="/blog/tag/education"> <i class="fa-solid fa-hashtag fa-sm"></i> education</a>   <a href="/blog/tag/assessment"> <i class="fa-solid fa-hashtag fa-sm"></i> assessment</a>   <a href="/blog/tag/artificial-intelligence"> <i class="fa-solid fa-hashtag fa-sm"></i> artificial-intelligence</a>   <a href="/blog/tag/teaching"> <i class="fa-solid fa-hashtag fa-sm"></i> teaching</a>   ·   <a href="/blog/category/notes"> <i class="fa-solid fa-tag fa-sm"></i> notes</a> </p> </header> <article class="post-content"> <div id="markdown-content"> <p>Every instructor has noticed it by now. A lab report or a homework set arrives polished, well organized and correct, and we can no longer be sure what it tells us about the student who submitted it. The grade still measures something. The question is what.</p> <p>A white paper from the Stanford Accelerator for Learning, written with researchers from ETS, the organization behind tests such as the GRE and TOEFL, takes this question seriously (McGee et al., 2026). It summarizes a meeting held at Stanford on 29 January 2026, where about 100 people from research, technology companies, schools and universities discussed how assessment should change now that AI is part of both learning and testing. It is a conference summary, not a research study, but it gathers the main arguments in one place.</p> <h2 id="1-why-traditional-assessment-is-under-strain">1. Why traditional assessment is under strain</h2> <p>The paper’s starting point is a mismatch that existed before AI: learning is a process, but assessment is mostly an event. A final exam or a submitted report shows whether a student arrived at a correct answer, and often says little about how they got there.</p> <p>Generative AI turns this mismatch into a problem of <strong>validity</strong>, the degree to which evidence supports what we conclude from a score. Students can now produce high-quality work without doing the learning that the work was meant to show. In that case, the paper warns, assessment may end up measuring skill with the technology rather than the skill we care about. A finished product is no longer reliable evidence of human capability on its own.</p> <p>AI also enters on the other side, in scoring. According to ETS researchers at the meeting, scoring is the most common use of AI in assessment today, and it brings its own validity threats:</p> <ul> <li> <strong>Construct-irrelevant variance.</strong> An AI scorer for a science test may reward good writing rather than scientific reasoning. If that systematically helps or hurts particular groups of students, it becomes a fairness problem.</li> <li> <strong>Construct underrepresentation.</strong> The scorer captures only part of what the assessment is meant to measure.</li> <li> <strong>Generalization and training data.</strong> Models may fail in contexts or for groups that were not in their training data.</li> <li> <strong>Calibration.</strong> Humans and AI may pay attention to different things when applying the same rubric.</li> </ul> <p>At the same time, what we should measure is changing. The paper points to AI literacy and to “durable skills” such as critical thinking, creativity, collaboration and adaptability, and cites the World Economic Forum’s estimate that employers expect 39% of workers’ core skills to change by 2030. The difficulty is that these constructs are poorly defined. Even AI literacy has no agreed definition, although an OECD and European Commission framework will feed into a PISA assessment of media and AI literacy in 2029.</p> <p><img src="/assets/img/blog/2026-12-05-assessment-chain.png" alt="Diagram of four stages of assessment, from producing work to making decisions, with the risks AI introduces at each stage and the responsible responses discussed in the white paper" style="width: 100%; height: auto;" data-zoomable=""></p> <p><em><strong>Figure 1.</strong> Where AI enters the assessment process, and the responses discussed in the white paper. Figure by Daeha Kim, summarizing McGee et al. (2026).</em></p> <h2 id="2-from-test-events-to-systems-of-evidence">2. From test events to systems of evidence</h2> <p>The central proposal is to move from isolated <strong>testing events</strong> to <strong>systems of inference</strong>: building up evidence about a learner from many sources over time, and drawing conclusions from the accumulated record rather than from one score.</p> <p>Several kinds of evidence were discussed:</p> <ul> <li> <strong>Process data:</strong> how students work through a task, including revisions, steps and time, not just the final answer.</li> <li> <strong>Conversation-based assessment:</strong> AI agents that ask follow-up questions so learners can show what they understand through dialogue.</li> <li> <strong>Scenario-based and role-play tasks:</strong> AI generates realistic situations, or acts as a partner to assess social skills.</li> <li> <strong>Portfolios:</strong> collections of work that show growth and application over a course or program.</li> <li> <strong>Live demonstrations:</strong> described at the meeting as the most authentic evidence of what someone can do, but expensive to run at scale.</li> <li> <strong>Stealth and continuous assessment:</strong> signals collected from everyday learning, which may reduce test anxiety and “assessment fatigue.”</li> </ul> <p>Figure 2 shows the idea with a toy example. A student’s skill grows during a semester. Two exams sample it twice, with error. Graded reports produced with AI help look excellent all semester and say nothing about the growth. Many small, noisy, low-stakes observations, combined over time, recover the trajectory with a stated uncertainty.</p> <p><img src="/assets/img/blog/2026-12-05-assessment-evidence.png" alt="Two panels from a simulation: a true skill curve with two exam scores and consistently high AI-assisted product scores, and many noisy low-stakes observations smoothed into an inferred trajectory with an uncertainty band" style="width: 100%; height: auto;" data-zoomable=""></p> <p><em><strong>Figure 2.</strong> An illustrative simulation, not data from the white paper. (a) A student’s true skill (black), two exam scores with measurement error, and grades on AI-assisted final products, which stay high regardless of skill. (b) Thirty-four noisy low-stakes observations combined with a kernel smoother into an estimated trajectory with ±2 standard errors. Figure by Daeha Kim.</em></p> <p>The paper is careful not to throw out summative assessment. High-stakes exams still have a role. The aim is for formative and summative assessment to serve clear and complementary purposes, so that no single test has the final word on a learner. It also notes a practical limit: more data does not automatically mean better insight. AI-based scoring of open responses may need more validity evidence than traditional scoring, and collecting that evidence costs money.</p> <h2 id="3-trust-transparency-and-the-people-in-the-loop">3. Trust, transparency and the people in the loop</h2> <p>The paper keeps returning to two requirements, validity and fairness. Several points from the discussion stood out to me:</p> <ul> <li> <strong>Humans stay responsible.</strong> Developers should avoid products that make fully automated high-stakes decisions, such as admissions or certification. The conclusion puts it simply: AI cannot be held accountable for the consequences of assessment decisions; people can.</li> <li> <strong>Trust does not require seeing everything.</strong> Emma Brunskill used the analogy of a microwave: we trust it without understanding its electronics, because there is a broader system of safeguards. What users need is to know what a system can reliably do and where it may fail.</li> <li> <strong>Transparency has limits.</strong> Revealing every detail of a scoring system can create vulnerabilities; some parts may need protecting to keep results trustworthy.</li> <li> <strong>Data need rules.</strong> Passive data collection raises harder ethical and privacy questions the more of it there is. One proposal is that learners should know why their data are used and be able to remove them from particular uses.</li> <li> <strong>Infrastructure comes first.</strong> Many school districts lack the basic data systems that AI-supported assessment assumes.</li> </ul> <p>The paper ends with recommendations for four groups. <strong>Education systems</strong> should pilot continuous and portfolio-based assessment in low-stakes settings and train teachers to interpret richer evidence. <strong>Researchers</strong> should define new constructs such as AI literacy in operational terms and develop validity standards for AI scoring. <strong>Developers</strong> should build for learning and interpretability rather than speed, keep humans in the loop and test across diverse learners. <strong>Funders</strong> should pay for validation and shared infrastructure, not only for new tools.</p> <h2 id="4-a-few-thoughts">4. A few thoughts</h2> <p><strong>A hydrologist’s reading.</strong> The shift the paper describes is familiar from monitoring. For decades, water quality was judged from occasional grab samples. Continuous sensors changed what we could see, including events that grab samples missed entirely. But they also brought new problems: sensor drift, gaps, enormous data volumes and the temptation to over-interpret. Continuous assessment will face the same trade-offs. More observations help only if each one is calibrated and we are honest about uncertainty, which is the point of Figure 2.</p> <p><strong>What it suggests for university courses.</strong> For an engineering course, the practical message is to grade more of the process and less of the polished product. Asking students to explain their modeling choices in person, keeping version histories of code, using short oral checks, and asking them to critique an AI-generated answer all produce evidence that AI cannot easily supply on the student’s behalf. None of this needs new technology. I have written about the <a href="/blog/2026/llm-writing-coding/">strengths and failure modes of LLMs for writing and coding</a>; students who understand those failure modes are already showing the kind of AI literacy the paper wants to measure.</p> <p><strong>Cautions.</strong> This is a summary of one meeting, not an empirical study, and the paper says so. It reports what speakers said, often without data, and many of the tools it describes are still in research. It was produced with ETS, whose business is assessment, so it is natural that the solution it sees is better and broader assessment. Some readers will also worry that “continuous evidence” can become continuous surveillance; the paper raises this risk but does not resolve it. And, fittingly, the authors disclose that ChatGPT was used for minor editing and an AI tool summarized the breakout sessions.</p> <p><strong>Questions to think about</strong></p> <ol> <li>In your own course, which assignments would still tell you what a student can do if every student used AI to complete them?</li> <li>Continuous assessment could reduce the weight of single exams, but it also means more data about students. Where would you draw the line?</li> <li>How would you define and measure “AI literacy” for students in your field?</li> </ol> <hr> <p><strong>한 줄 요약 (Korean summary).</strong> McGee 등(2026)은 2026년 1월 스탠퍼드에서 열린 회의에서 나온 논의를 정리해, 생성형 AI가 과제의 완성물만으로는 학생의 실력을 판단하기 어렵게 만들고, AI 채점도 글솜씨 같은 측정 대상과 무관한 요소를 반영하는 등 타당도와 공정성 문제를 낳는다고 지적했다. 그 대안으로 한 번의 시험이 아니라 과정 데이터, 대화형 평가, 포트폴리오, 시연처럼 여러 증거를 시간에 걸쳐 쌓아 판단하는 “추론 체계”로의 전환을 제안하되, 고부담 시험의 역할은 유지하고 AI 활용 소양처럼 아직 정의가 모호한 역량은 먼저 명확히 정의해야 한다고 강조한다. 신뢰를 위해서는 사람이 최종 판단에 참여하고, 입학이나 자격 같은 고부담 결정을 AI에만 맡기지 않으며, 데이터 이용 목적을 투명하게 밝혀야 한다는 것이 핵심이다. 실증 연구가 아니라 평가 기관과 함께 만든 회의 요약이라는 한계는 있지만, 공학 수업에서도 완성된 보고서보다 모델링 선택의 설명, 코드 이력, 구두 점검처럼 과정을 평가하는 쪽으로 무게를 옮겨야 한다는 점을 생각하게 한다.</p> <hr> <p><strong>Reference</strong></p> <p>McGee, N. J., Thille, C., Choi, I., Ercikan, K., &amp; Hau, I. C. (2026). <em>Responsible assessment in the AI era: Key insights from a future-focused convening</em>. Stanford Accelerator for Learning, Stanford University. <a href="https://acceleratelearning.stanford.edu/story/white-paper-responsible-student-assessments-in-the-ai-era/" rel="external nofollow noopener" target="_blank">https://acceleratelearning.stanford.edu/story/white-paper-responsible-student-assessments-in-the-ai-era/</a></p> <p><em>The figures are original. The Python scripts that produce them are available on GitHub: <a href="https://github.com/daehakim-waterlab/daehakim-waterlab.github.io/blob/main/scripts/blog/2026-12-05-assessment-chain.py" rel="external nofollow noopener" target="_blank">Figure 1</a> and <a href="https://github.com/daehakim-waterlab/daehakim-waterlab.github.io/blob/main/scripts/blog/2026-12-05-assessment-evidence.py" rel="external nofollow noopener" target="_blank">Figure 2</a>.</em></p> </div> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Daeha Kim. Department of Civil Engineering, Jeonbuk National University · #257, Engineering Building I, 567 Baekje-daero, Deokjin-gu, Jeonju-si, Jeonbuk State 54896, Republic of Korea<br> Office +82-63-270-2426 · <a href="mailto:daeha.kim@jbnu.ac.kr">daeha.kim@jbnu.ac.kr</a><br> Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-home",
+    title: "Home",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "Research",
+          description: "Hydrologic processes and water resources management under climatic and socioeconomic uncertainty.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-people",
+          title: "People",
+          description: "Principal investigator, lab members, and alumni.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/people/";
+          },
+        },{id: "dropdown-peer-reviewed-journal-articles",
+              title: "Peer-reviewed Journal Articles",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/publications/journal-articles/";
+              },
+            },{id: "dropdown-book-chapters",
+              title: "Book Chapters",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/publications/book-chapters/";
+              },
+            },{id: "dropdown-technical-reports",
+              title: "Technical Reports",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/publications/technical-reports/";
+              },
+            },{id: "nav-projects",
+          title: "Projects",
+          description: "Funded research projects, ongoing and completed.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "dropdown-a-brief-history-of-fluid-mechanics-and-water-sciences",
+              title: "A Brief History of Fluid Mechanics and Water Sciences",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/water-history/";
+              },
+            },{id: "dropdown-engineering-hydrology",
+              title: "Engineering Hydrology",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/teaching/engineering-hydrology/";
+              },
+            },{id: "dropdown-hydraulics",
+              title: "Hydraulics",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/teaching/hydraulics/";
+              },
+            },{id: "dropdown-physical-hydrology",
+              title: "Physical Hydrology",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/teaching/physical-hydrology/";
+              },
+            },{id: "dropdown-statistical-hydrology",
+              title: "Statistical Hydrology",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/teaching/statistical-hydrology/";
+              },
+            },{id: "dropdown-bayesian-data-analysis",
+              title: "Bayesian Data Analysis",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/teaching/bayesian-data-analysis/";
+              },
+            },{id: "dropdown-terrestrial-hydrometeorology",
+              title: "Terrestrial Hydrometeorology",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/teaching/terrestrial-hydrometeorology/";
+              },
+            },{id: "dropdown-earth-system-science",
+              title: "Earth System Science",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/teaching/earth-system-science/";
+              },
+            },{id: "dropdown-urban-science",
+              title: "Urban Science",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/teaching/urban-science/";
+              },
+            },{id: "nav-blog",
+          title: "Blog",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-join-us",
+          title: "Join us",
+          description: "For prospective graduate students and undergraduate researchers.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/join/";
+          },
+        },{id: "post-if-ai-can-write-the-report-what-does-a-grade-measure-responsible-assessment-in-the-ai-era",
+        
+          title: "If AI can write the report, what does a grade measure? Responsible assessment...",
+        
+        description: "A Stanford Accelerator for Learning and ETS white paper argues that assessment must move from single test events and finished products toward continuous evidence of how people learn, with AI used carefully and humans kept responsible for decisions.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/responsible-assessment-ai/";
+          
+        },
+      },{id: "post-situational-awareness-in-2024-and-2026-from-counting-ooms-to-self-improving-ai",
+        
+          title: "Situational Awareness in 2024 and 2026: from counting OOMs to self-improving AI",
+        
+        description: "Leopold Aschenbrenner&#39;s June 2024 essay predicted AGI by 2027 from trends in compute and algorithms. His fund&#39;s November 2026 investor letter says those trends held and are now bending upward. A comparison of the two, with the 2024 numbers checked against what has been measured since.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/situational-awareness-revisited/";
+          
+        },
+      },{id: "post-what-is-one-tonne-of-co-worth-unpacking-the-social-cost-of-carbon",
+        
+          title: "What is one tonne of CO₂ worth? Unpacking the social cost of carbon...",
+        
+        description: "A new review by Rising, Moore and Howard explains how the social cost of carbon is calculated, why estimates differ so much, what recent research has added, and why nearly every estimate still points to stronger climate policy.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/social-cost-of-carbon-review/";
+          
+        },
+      },{id: "post-two-record-hot-years-and-the-rivers-dropped",
+        
+          title: "Two record-hot years, and the rivers dropped",
+        
+        description: "A global analysis finds that streamflow and lake storage fell together in 2023-2024 by more than in any two years since 1991. Most of the missing river flow was in South America, where El Niño and a very warm Atlantic acted at the same time.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/abrupt-surface-water-decline/";
+          
+        },
+      },{id: "post-smarter-ai-or-better-organized-ai-why-coordination-may-decide-when-the-economy-changes",
+        
+          title: "Smarter AI or better-organized AI? Why coordination may decide when the economy changes...",
+        
+        description: "Imas, Koh and Legg at Google DeepMind argue that the individual AI model is the wrong thing to watch. Competence changes the economy gradually; the ability of agents to work together could change it abruptly. Notes on their four regimes of AI capability.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/economics-of-intelligence/";
+          
+        },
+      },{id: "post-building-effective-ai-agents-start-simple-add-steps-only-when-they-pay",
+        
+          title: "Building effective AI agents: start simple, add steps only when they pay",
+        
+        description: "Key lessons from Anthropic&#39;s widely read guide to building LLM agents: the difference between workflows and agents, five workflow patterns and when each one fits, why simple beats sophisticated, and why the tools an agent uses deserve as much care as its prompt.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/building-effective-agents/";
+          
+        },
+      },{id: "post-clean-water-scarcity-when-there-is-water-but-not-water-you-can-use",
+        
+          title: "Clean water scarcity: when there is water, but not water you can use...",
+        
+        description: "Most global water scarcity estimates only ask whether there is enough water. Jones, Bierkens and van Vliet also ask whether it is clean enough to use, and find that 55% of the world&#39;s people already face clean water scarcity at least one month a year.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/clean-water-scarcity/";
+          
+        },
+      },{id: "post-water-bankruptcy-when-a-water-crisis-never-ends",
+        
+          title: "Water bankruptcy: when a water crisis never ends",
+        
+        description: "Kaveh Madani proposes a formal definition of water bankruptcy, a state in which a society has overspent its water for so long that some damage cannot be undone. A UN University report now argues that the world as a whole has entered an era of water bankruptcy.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/water-bankruptcy/";
+          
+        },
+      },{id: "post-the-shrinking-frozen-reservoirs-of-the-american-west",
+        
+          title: "The shrinking frozen reservoirs of the American West",
+        
+        description: "The first complete count of glacier change in the conterminous United States, by Fountain and colleagues, finds that about a quarter of the glaciers have disappeared since the mid-twentieth century and a third of the ice is gone, weakening a natural buffer against late-summer drought.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/us-glacier-loss/";
+          
+        },
+      },{id: "post-when-floods-team-up-what-378-studies-tell-us-about-compound-flooding",
+        
+          title: "When floods team up: what 378 studies tell us about compound flooding",
+        
+        description: "A systematic review by Mohseni and colleagues looks at compound floods, where heavy rain, high rivers and storm surge strike together. Such events are much more likely than we assume if we treat each driver separately, and research is still thin where it matters most.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/compound-flooding-review/";
+          
+        },
+      },{id: "post-beyond-the-drought-map-monitoring-what-drought-actually-does",
+        
+          title: "Beyond the drought map: monitoring what drought actually does",
+        
+        description: "A Perspective by AghaKouchak and colleagues argues that drought monitoring should move from measuring how dry it is to forecasting what the drought will do, including the heatwaves, wildfires, debris flows and floods that often follow it.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/impact-based-drought-monitoring/";
+          
+        },
+      },{id: "post-ten-years-after-paris-what-the-2026-lancet-countdown-says-about-climate-and-health",
+        
+          title: "Ten years after Paris: what the 2026 Lancet Countdown says about climate and...",
+        
+        description: "The tenth Lancet Countdown report tracks 54 indicators of how climate change affects our health. Its message is that the harms have not only grown since the Paris Agreement, but grown faster, from deadly heat to droughts and extreme rainfall.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/lancet-countdown-2026/";
+          
+        },
+      },{id: "post-push-until-it-breaks-why-good-research-tells-you-where-it-fails",
+        
+          title: "Push until it breaks: why good research tells you where it fails",
+        
+        description: "A Nature Communications editorial asks engineers to test their methods and models until they fail and to report where and why. Hydrologists have argued the same for forty years, and a changing climate makes the point more urgent than ever.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/push-until-it-breaks/";
+          
+        },
+      },{id: "post-ageing-pipes-ageing-people-the-double-ageing-of-water-infrastructure",
+        
+          title: "Ageing pipes, ageing people: the double ageing of water infrastructure",
+        
+        description: "A reading of a Nature Water comment by Vahedifard and colleagues: much of the world&#39;s water infrastructure was built for young, growing societies after the Second World War, and both the pipes and the people they serve have now grown old, a mismatch that matters more as climate extremes intensify.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/double-ageing-water/";
+          
+        },
+      },{id: "post-global-fossil-co2-emissions-set-to-fall-in-2026-the-first-drop-since-covid",
+        
+          title: "Global fossil CO2 emissions set to fall in 2026, the first drop since...",
+        
+        description: "The Hormuz crisis has pushed global oil demand into its first decline since 2020, and new estimates suggest fossil CO2 emissions will fall by about 0.5% this year. Why it is happening, how it compares with past declines, why coal is rising at the same time, and whether the drop can last.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/emissions-fall-2026/";
+          
+        },
+      },{id: "post-the-ai-expectations-gap-what-the-public-and-ai-insiders-expect-by-2030",
+        
+          title: "The AI expectations gap: what the public and AI insiders expect by 2030...",
+        
+        description: "A reading of a new survey comparing about 11,000 US adults with staff at a frontier AI lab: both agree on what AI can do today, but they disagree sharply about 2030, about their own jobs and about the economy, and the gap seems to come from experience rather than from different theories.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-expectations-gap/";
+          
+        },
+      },{id: "post-how-the-brain-invented-learning-part-vi-the-future-of-intelligence",
+        
+          title: "How the brain invented learning, part VI: the future of intelligence",
+        
+        description: "A closing note on Max Bennett&#39;s A Brief History of Intelligence: how short the age of language is on the geologic time scale, what AI has achieved since the book appeared, whether transformer-based language models can lead to a sixth breakthrough, and how uncertain the forecasts really are.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/brain-invented-learning-6/";
+          
+        },
+      },{id: "post-how-the-brain-invented-learning-part-v-speaking-in-a-brief-history-of-intelligence",
+        
+          title: "How the brain invented learning, part V: speaking in A Brief History of...",
+        
+        description: "Notes on the last of Max Bennett&#39;s five breakthroughs: how a perfect storm of savannah life, tool making, gossip and cooking gave early humans language, why language let ideas accumulate across generations, and what large language models, which learned language without a body, can and cannot tell us.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/brain-invented-learning-5/";
+          
+        },
+      },{id: "post-green-amber-red-how-geoscientists-should-use-ai-in-research-and-publishing",
+        
+          title: "Green, amber, red: how geoscientists should use AI in research and publishing",
+        
+        description: "A reading of a Nature Geoscience editorial on the responsible use of AI: the new Springer Nature traffic-light framework for authors, reviewers and editors, why disclosure and human accountability matter, and what the rules might mean for everyday work in hydrology.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-traffic-light/";
+          
+        },
+      },{id: "post-how-the-brain-invented-learning-part-iv-mentalizing-in-a-brief-history-of-intelligence",
+        
+          title: "How the brain invented learning, part IV: mentalizing in A Brief History of...",
+        
+        description: "Notes on the fourth of Max Bennett&#39;s five breakthroughs: how early primates built a model of their own mind, why theory of mind, imitation learning and planning for future needs may be three uses of that one model, and what language models passing false-belief tests do and do not show.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/brain-invented-learning-4/";
+          
+        },
+      },{id: "post-how-fast-will-ai-spread-and-how-many-chips-will-it-need-a-rough-estimate",
+        
+          title: "How fast will AI spread, and how many chips will it need? A...",
+        
+        description: "A back-of-the-envelope look at when demand for AI might peak, built from how slowly earlier office technologies changed work, how fast generative AI is spreading in 2026, and a simple model of why chip purchases peak long before AI use does. An estimate with stated assumptions, not a forecast or investment advice.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-demand-peak/";
+          
+        },
+      },{id: "post-an-ai-that-reasons-like-a-physician-the-science-study-and-how-far-models-have-come-since",
+        
+          title: "An AI that reasons like a physician? The Science study, and how far...",
+        
+        description: "A summary of Brodeur et al. (2026) in Science, which tested OpenAI&#39;s o1 against hundreds of physicians on clinical reasoning and in a real emergency department, with the models and dates involved and my view of how today&#39;s models would compare.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/llm-physician-reasoning/";
+          
+        },
+      },{id: "post-how-the-brain-invented-learning-part-iii-simulating-in-a-brief-history-of-intelligence",
+        
+          title: "How the brain invented learning, part III: simulating in A Brief History of...",
+        
+        description: "Notes on the third of Max Bennett&#39;s five breakthroughs: how early mammals built models of the world and of themselves, what simulation let them do, from planning and counterfactual learning to episodic memory and planned movement, and how the same idea became model-based reinforcement learning.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/brain-invented-learning-3/";
+          
+        },
+      },{id: "post-why-climate-science-and-economics-talk-past-each-other",
+        
+          title: "Why climate science and economics talk past each other",
+        
+        description: "A reading of a Nature Climate Change comment by Sherwood and colleagues: why the gap between physical climate science and economics distorts the climate costs that reach policy and finance, and four ways to close it.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/climate-economics-gap/";
+          
+        },
+      },{id: "post-more-compute-better-ai-how-much-better",
+        
+          title: "More compute, better AI: how much better?",
+        
+        description: "What neural scaling laws actually predict when hardware and compute grow, where the extra compute comes from, how much thinking longer adds, and the limits of power, data and money, checked against the primary sources as of October 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-scaling-compute/";
+          
+        },
+      },{id: "post-model-distillation-how-ai-models-learn-from-each-other-and-what-they-lose",
+        
+          title: "Model distillation: how AI models learn from each other, and what they lose...",
+        
+        description: "What distillation is, why it lets new models catch up with the frontier so quickly, why it has become a dispute between AI labs, whether it can be prevented, and the limits of models built this way.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/model-distillation/";
+          
+        },
+      },{id: "post-how-the-brain-invented-learning-part-ii-reinforcing-in-a-brief-history-of-intelligence",
+        
+          title: "How the brain invented learning, part II: reinforcing in A Brief History of...",
+        
+        description: "Notes on the second of Max Bennett&#39;s five breakthroughs: how early vertebrates learned by trial and error, how reinforcement learning ran into the same problem, and why dopamine turned out to be the TD error.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/brain-invented-learning-2/";
+          
+        },
+      },{id: "post-heat-stressed-workers-add-about-41-to-the-social-cost-of-carbon",
+        
+          title: "Heat-stressed workers add about $41 to the social cost of carbon",
+        
+        description: "A reading of Moore et al. (2026) in Nature Climate Change: lost labour productivity under heat stress costs about 41 US dollars per ton of CO₂, a revised agriculture estimate falls from 95 to 29 dollars, and the total social cost of carbon settles near 180 dollars with much less uncertainty.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/heat-labour-carbon-cost/";
+          
+        },
+      },{id: "post-wind-makes-ecosystems-spend-more-water-for-the-same-carbon",
+        
+          title: "Wind makes ecosystems spend more water for the same carbon",
+        
+        description: "A hydrologist&#39;s reading of Wang et al. (2026) in Nature Climate Change: across 146 flux towers, windier days lower ecosystem water use efficiency, mostly by speeding up evaporation, and the decline of global winds (&#39;stilling&#39;) has been quietly raising it.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/wind-water-use-efficiency/";
+          
+        },
+      },{id: "post-how-the-brain-invented-learning-part-i-steering-in-a-brief-history-of-intelligence",
+        
+          title: "How the brain invented learning, part I: steering in A Brief History of...",
+        
+        description: "Notes on the first of Max Bennett&#39;s five breakthroughs: how the first neurons and brains appeared, how bilaterian worms learned to steer by good and bad, and how even their simple learning already faced problems that AI still struggles with.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/brain-invented-learning/";
+          
+        },
+      },{id: "post-why-llms-make-things-up-and-what-you-can-do-about-it",
+        
+          title: "Why LLMs make things up, and what you can do about it",
+        
+        description: "A short guide to LLM hallucination (confabulation): what it is, why it happens, why reasoning-era models do it less, which models do it least as of October 2026, and practical habits that cut the errors you see.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/llm-hallucination/";
+          
+        },
+      },{id: "post-farm-lime-turns-out-to-be-a-carbon-sink",
+        
+          title: "Farm lime turns out to be a carbon sink",
+        
+        description: "Climate inventories count agricultural lime as a CO₂ source. A century of Mississippi River chemistry says the opposite: measured against the acids that farming and pollution add to soils, liming has removed CO₂ from the air.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/liming-carbon-sink/";
+          
+        },
+      },{id: "post-heat-and-the-mind-what-we-know-about-climate-change-and-mental-health",
+        
+          title: "Heat and the mind: what we know about climate change and mental health...",
+        
+        description: "A summary of the umbrella review by Radua et al. (2024) in World Psychiatry: which links between heat, extreme weather, air pollution and mental health hold up, how large they are, why even young and healthy people should care, and what the evidence cannot yet say.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/heat-and-mind/";
+          
+        },
+      },{id: "post-a-short-history-of-ai-part-3-transformers-and-large-language-models-2017-2026",
+        
+          title: "A short history of AI, part 3: transformers and large language models (2017–2026)...",
+        
+        description: "The last of three posts on how artificial intelligence developed: pre-training, the scaling era, ChatGPT and the assistants that followed, models that reason and act, AI for weather and floods, and where things stand in late 2026.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-history-3/";
+          
+        },
+      },{id: "post-a-short-history-of-ai-part-2-data-gpus-and-deep-learning-1997-2017",
+        
+          title: "A short history of AI, part 2: data, GPUs and deep learning (1997–2017)...",
+        
+        description: "The second of three posts on how artificial intelligence developed: the turn to statistical learning, the return of neural networks, ImageNet and AlexNet, AlphaGo, and the attention mechanism that set the stage for today&#39;s language models.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-history-2/";
+          
+        },
+      },{id: "post-a-short-history-of-ai-part-1-from-turing-to-deep-blue-1936-1997",
+        
+          title: "A short history of AI, part 1: from Turing to Deep Blue (1936–1997)...",
+        
+        description: "The first of three posts on how artificial intelligence developed: Turing&#39;s machine and his test, the founding of the field, the perceptron and its limits, expert systems, two AI winters, and the chess match that closed the century.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-history-1/";
+          
+        },
+      },{id: "post-vibe-coding-vibe-writing-vibe-working-what-decides-whether-it-works",
+        
+          title: "Vibe coding, vibe writing, vibe working: what decides whether it works",
+        
+        description: "Where the term vibe coding came from, how its accuracy is measured, the factors that decide whether AI-generated code is right, and how far the same approach goes for writing and for office work.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/vibe-coding/";
+          
+        },
+      },{id: "post-writing-and-coding-with-llms-what-we-gain-what-we-lose-and-how-to-catch-the-errors",
+        
+          title: "Writing and coding with LLMs: what we gain, what we lose, and how...",
+        
+        description: "What the evidence says about using large language models to write and to code: where they help, where human-only work is still better, why our own sense of how well it went is unreliable, and practical ways to detect the errors.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/llm-writing-coding/";
+          
+        },
+      },{id: "post-how-much-water-and-carbon-does-ai-use",
+        
+          title: "How much water and carbon does AI use?",
+        
+        description: "Four recent papers on the water and carbon footprints of AI data centers: where the water goes, why most of it is hidden at the power plant, why the local picture matters more than the global one, and why transparency is the first thing to fix.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ai-water-carbon/";
+          
+        },
+      },{id: "post-where-our-co-goes-and-how-much-is-left-to-emit",
+        
+          title: "Where our CO₂ goes, and how much is left to emit",
+        
+        description: "A hydrologist&#39;s reading of the Global Carbon Budget 2025 and two companion papers: the carbon cycle as a mass balance, why the land sink is weaker than we thought, what the remaining carbon budget means, and which sectors emit how much.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/carbon-budget/";
+          
+        },
+      },{id: "post-does-living-through-extreme-weather-make-people-act-on-climate",
+        
+          title: "Does living through extreme weather make people act on climate?",
+        
+        description: "A new Registered Report in Nature Climate Change linked 1,451 Americans&#39; real carbon choices to the extreme weather recorded in their counties. Party affiliation shaped what people paid attention to; the weather itself did not, unless people read it as climate change.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/weather-and-climate-action/";
+          
+        },
+      },{id: "post-will-the-atlantic-overturning-tip-and-how-fast-would-we-feel-it",
+        
+          title: "Will the Atlantic overturning tip, and how fast would we feel it?",
+        
+        description: "A check-up on the Atlantic Meridional Overturning Circulation based on two new papers: what the observations show, why the models are probably too optimistic, why the speed of emissions matters, and whether a collapse would be sudden or slow.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/amoc-diagnosis/";
+          
+        },
+      },{id: "post-from-chatbot-to-coworker-three-years-of-llms-in-hydrology",
+        
+          title: "From chatbot to coworker: three years of LLMs in hydrology",
+        
+        description: "Re-reading a 2023 editorial on ChatGPT in hydrology next to two new papers and a book on AI: what LLMs could not do then, what agents can do now, and why most research has not switched yet.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/from-chatbot-to-coworker/";
+          
+        },
+      },{id: "post-approaching-1-5-c-from-above",
+        
+          title: "Approaching 1.5°C from above",
+        
+        description: "What UNEP&#39;s Limiting Overshoot report says about exceeding 1.5°C, why every five years of delay costs about 0.1°C, and what a temperature that rises and then falls means for water engineering.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/approaching-1p5-from-above/";
+          
+        },
+      },{id: "news-dr-jong-ahn-chun-apec-climate-center-gave-a-seminar-at-the-lab",
+          title: 'Dr. Jong Ahn Chun (APEC Climate Center) gave a seminar at the lab....',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-journal-of-korea-water-resources-association-on-a-univariate-climate-response-function-approach-for-evaluating-structural-adaptation-strategies-in-the-dongjin-river-basin-doi-https-doi-org-10-3741-jkwra-2025-58-4-287",
+          title: 'New paper in _Journal of Korea Water Resources Association_ on a univariate climate...',
+          description: "",
+          section: "News",},{id: "news-seoung-cheol-lee-received-the-best-paper-award-at-the-korea-water-resources-association-kwra-conference",
+          title: 'Seoung Cheol Lee received the Best Paper Award at the Korea Water Resources...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-journal-of-hydrology-testing-new-potential-evaporation-formulations-for-identifying-soil-moisture-deficiency-in-agricultural-areas-under-global-warming-doi-https-doi-org-10-1016-j-jhydrol-2025-133760",
+          title: 'New paper in _Journal of Hydrology_ testing new potential evaporation formulations for identifying...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-journal-of-hydrometeorology-showing-that-parameter-estimation-methods-have-minimal-impact-on-drought-identification-with-the-complementary-evaporation-principle-doi-https-doi-org-10-1175-jhm-d-24-0136-1",
+          title: 'New paper in _Journal of Hydrometeorology_ showing that parameter estimation methods have minimal...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-journal-of-hydrology-evaluating-rainfall-estimates-derived-from-soil-moisture-using-soil-hydraulic-properties-over-the-korean-peninsula-doi-https-doi-org-10-1016-j-jhydrol-2025-134267",
+          title: 'New paper in _Journal of Hydrology_ evaluating rainfall estimates derived from soil moisture...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-journal-of-korea-water-resources-association-on-a-global-scale-drought-assessment-that-accounts-for-vegetation-response-to-atmospheric-co-doi-https-doi-org-10-3741-jkwra-2025-58-9-781",
+          title: 'New paper in _Journal of Korea Water Resources Association_ on a global-scale drought...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-journal-of-hydrology-regional-studies-comparing-a-hybrid-approach-with-conventional-and-machine-learning-daily-streamflow-prediction-in-ungauged-basins-doi-https-doi-org-10-1016-j-ejrh-2025-102854",
+          title: 'New paper in _Journal of Hydrology: Regional Studies_ comparing a hybrid approach with...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-journal-of-korea-water-resources-association-on-south-korea-39-s-dependency-on-global-agricultural-sectors-and-the-impacts-of-supply-shocks-using-a-multi-regional-input-output-analysis-doi-https-doi-org-10-3741-jkwra-2025-58-11-1047",
+          title: 'New paper in _Journal of Korea Water Resources Association_ on South Korea&amp;#39;s dependency...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-npj-climate-and-atmospheric-science-a-structural-correction-to-atmospheric-evaporative-demand-narrows-the-gap-between-offline-aridity-diagnostics-and-earth-system-model-projections-doi-https-doi-org-10-1038-s41612-025-01306-3",
+          title: 'New paper in _npj Climate and Atmospheric Science_: a structural correction to atmospheric...',
+          description: "",
+          section: "News",},{id: "news-lab-members-presented-posters-at-the-egu-general-assembly-2026-in-vienna",
+          title: 'Lab members presented posters at the EGU General Assembly 2026 in Vienna.',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-weather-and-climate-extremes-on-two-regimes-of-north-american-heatwaves-and-how-they-change-in-the-future-doi-https-doi-org-10-1016-j-wace-2026-100912",
+          title: 'New paper in _Weather and Climate Extremes_ on two regimes of North American...',
+          description: "",
+          section: "News",},{id: "news-new-data-descriptor-in-scientific-data-global-cmip6-based-datasets-of-vegetation-responsive-and-feedback-deflated-potential-evapotranspiration-doi-https-doi-org-10-1038-s41597-026-07553-0",
+          title: 'New data descriptor in _Scientific Data_: global CMIP6-based datasets of vegetation-responsive and feedback-deflated...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-journal-of-hydrology-on-the-persistent-performance-of-the-power-function-complementary-relationship-in-earth-system-models-under-a-warming-scenario-doi-https-doi-org-10-1016-j-jhydrol-2026-135813",
+          title: 'New paper in _Journal of Hydrology_ on the persistent performance of the power-function...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-hydrological-processes-on-the-roles-of-atmospheric-demand-and-water-availability-in-flash-drought-development-across-northeast-asia-doi-https-doi-org-10-1002-hyp-70618",
+          title: 'New paper in _Hydrological Processes_ on the roles of atmospheric demand and water...',
+          description: "",
+          section: "News",},{id: "news-new-paper-in-climate-services-on-integrating-crop-simulation-and-climate-service-delivery-for-food-security-in-pacific-island-countries-with-a-taro-case-study-in-vanuatu-doi-https-doi-org-10-1016-j-cliser-2026-100708",
+          title: 'New paper in _Climate Services_ on integrating crop simulation and climate service delivery...',
+          description: "",
+          section: "News",},{id: "news-ph-d-student-seoung-cheol-lee-was-selected-as-an-outstanding-doctoral-scholar-in-science-and-engineering-by-the-ministry-of-science-and-ict",
+          title: 'Ph.D. student Seoung Cheol Lee was selected as an Outstanding Doctoral Scholar in...',
+          description: "",
+          section: "News",},{id: "teachings-bayesian-data-analysis",
+          title: 'Bayesian Data Analysis',
+          description: "Graduate course, Department of Civil Engineering, Jeonbuk National University",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teaching/bayesian-data-analysis/";
+            },},{id: "teachings-earth-system-science",
+          title: 'Earth System Science',
+          description: "Graduate course, Department of Civil Engineering, Jeonbuk National University",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teaching/earth-system-science/";
+            },},{id: "teachings-engineering-hydrology",
+          title: 'Engineering Hydrology',
+          description: "Department of Civil Engineering, Jeonbuk National University",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teaching/engineering-hydrology/";
+            },},{id: "teachings-hydraulics",
+          title: 'Hydraulics',
+          description: "Department of Civil Engineering, Jeonbuk National University",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teaching/hydraulics/";
+            },},{id: "teachings-physical-hydrology",
+          title: 'Physical Hydrology',
+          description: "Graduate course, Department of Civil Engineering, Jeonbuk National University",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teaching/physical-hydrology/";
+            },},{id: "teachings-statistical-hydrology",
+          title: 'Statistical Hydrology',
+          description: "Department of Civil Engineering, Jeonbuk National University",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teaching/statistical-hydrology/";
+            },},{id: "teachings-terrestrial-hydrometeorology",
+          title: 'Terrestrial Hydrometeorology',
+          description: "Graduate course, Department of Civil Engineering, Jeonbuk National University",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teaching/terrestrial-hydrometeorology/";
+            },},{id: "teachings-urban-science",
+          title: 'Urban Science',
+          description: "Graduate course, Department of Civil Engineering, Jeonbuk National University",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teaching/urban-science/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%64%61%65%68%61.%6B%69%6D@%6A%62%6E%75.%61%63.%6B%72", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/daehakim-waterlab", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
