@@ -8,8 +8,6 @@ categories: notes
 related_posts: false
 ---
 
-_Updated 5 December 2026: this post first covered only the 2024 essay. It now compares the essay with the fund's November 2026 investor letter._
-
 In June 2024, Leopold Aschenbrenner, who had worked on OpenAI's superalignment team, published a 165-page essay series called _Situational Awareness: The Decade Ahead_ (Aschenbrenner, 2024). Its claim was bold: artificial general intelligence (AGI), systems that can do the work of an AI researcher, is "strikingly plausible" by 2027, and superintelligence could follow within a few years.
 
 A few months later he started an investment fund with the same name. On 24 November 2026, the fund sent its investors a 167-page letter, its fifth, which has been widely reported (Situational Awareness LP, 2026; CNBC, 2026). Much of it is about investments and the fund's own losses, which I leave aside. But its first part is a direct sequel to the essay: a self-assessment of the 2024 predictions and a new forecast for 2027.
