@@ -1,91 +1,120 @@
 ---
 layout: post
-title: "Situational Awareness, two and a half years later: checking a 2024 forecast of AGI"
+title: "Situational Awareness in 2024 and 2026: from counting OOMs to self-improving AI"
 date: 2026-12-05 02:40:00 +0900
-description: "Leopold Aschenbrenner's 2024 essay series predicted AGI by 2027 by extrapolating trends in compute, algorithms and investment. A summary of its argument, and a check of its numbers against what had been measured by late 2026."
+description: "Leopold Aschenbrenner's June 2024 essay predicted AGI by 2027 from trends in compute and algorithms. His fund's November 2026 investor letter says those trends held and are now bending upward. A comparison of the two, with the 2024 numbers checked against what has been measured since."
 tags: artificial-intelligence scaling-laws forecasting data-centers
 categories: notes
 related_posts: false
 ---
 
-In June 2024, Leopold Aschenbrenner, who had worked on OpenAI's superalignment team, published a 165-page essay series called _Situational Awareness: The Decade Ahead_ (Aschenbrenner, 2024). Its claim was bold: artificial general intelligence (AGI), systems that can do the work of an AI researcher, is "strikingly plausible" by 2027, and superintelligence could follow within a few years. The essay spread widely, partly because it did not rest on intuition. It rested on counting.
+_Updated 5 December 2026: this post first covered only the 2024 essay. It now compares the essay with the fund's November 2026 investor letter._
 
-It has been two and a half years, so the essay can now be checked. This post summarizes its argument and compares its numbers with what has been measured since. I have written about the [scaling of AI compute]({% post_url 2026-10-29-ai-scaling-compute %}) and about [how fast AI demand might grow]({% post_url 2026-11-07-ai-demand-peak %}); this post uses many of the same sources.
+In June 2024, Leopold Aschenbrenner, who had worked on OpenAI's superalignment team, published a 165-page essay series called _Situational Awareness: The Decade Ahead_ (Aschenbrenner, 2024). Its claim was bold: artificial general intelligence (AGI), systems that can do the work of an AI researcher, is "strikingly plausible" by 2027, and superintelligence could follow within a few years.
 
-## 1. The argument: count the orders of magnitude
+A few months later he started an investment fund with the same name. On 24 November 2026, the fund sent its investors a 167-page letter, its fifth, which has been widely reported (Situational Awareness LP, 2026; CNBC, 2026). Much of it is about investments and the fund's own losses, which I leave aside. But its first part is a direct sequel to the essay: a self-assessment of the 2024 predictions and a new forecast for 2027.
 
-The core method is simple. Aschenbrenner tracks progress in **orders of magnitude (OOMs)**, factors of ten, of "effective compute," and he adds up three sources:
+So we now have the same author's forecast at two points in time, two and a half years apart. This post compares them and checks the 2024 numbers against independent data. I have written about the [scaling of AI compute]({% post_url 2026-10-29-ai-scaling-compute %}) and about [how fast AI demand might grow]({% post_url 2026-11-07-ai-demand-peak %}); this post uses many of the same sources.
 
-- **Physical compute.** The compute used to train frontier models had been growing about 0.5 OOM per year (roughly 3× per year), far faster than Moore's law, because companies were spending much more.
-- **Algorithmic efficiency.** Better methods let a model reach the same performance with less compute, also about 0.5 OOM per year according to the estimates he cited.
-- **"Unhobbling."** Models are held back by obvious limits: they answer in a few hundred tokens, cannot use tools and do not work on long tasks. Removing these limits, for example by letting models "think" for many thousands of tokens and act as agents, would add large gains that do not show up in the compute numbers.
+## 1. The 2024 essay: count the orders of magnitude
 
-GPT-2 to GPT-4 was about 4.5–6 OOMs of effective compute and took models from roughly preschool to smart-high-school level, in his analogy. Adding the trends, he expected another 3–6 OOMs (best guess about 5) by the end of 2027, plus the step from chatbot to agent. Another jump of that size, he argued, would bring models that can work as "drop-in remote workers," including AI researchers.
+Aschenbrenner tracked progress in **orders of magnitude (OOMs)**, factors of ten, of "effective compute," and added up three sources:
 
-The rest of the essay follows from that claim:
+- **Physical compute.** The compute used to train frontier models had been growing about 0.5 OOM per year (roughly 3× per year), mainly because companies were spending much more.
+- **Algorithmic efficiency.** Better methods let a model reach the same performance with less compute, also about 0.5 OOM per year.
+- **"Unhobbling."** Removing obvious limits, for example letting models think for many thousands of tokens, use tools and work as agents, would add gains that do not show up in the compute numbers.
 
-- **An intelligence explosion.** Millions of automated AI researchers could compress a decade of algorithmic progress into a year, leading quickly to superintelligence.
-- **The trillion-dollar cluster.** The largest training clusters would grow about tenfold every two years, from about 1 gigawatt (GW) and US\\$10s of billions around 2026 to about 10 GW in 2028 and about 100 GW, more than 20% of US electricity production, by 2030.
-- **Security and alignment.** The leading labs' secrets and model weights were poorly protected against state actors, and reliably controlling systems much smarter than us remained an unsolved technical problem.
-- **Geopolitics.** He framed AI as a race between the United States and China and predicted that by 2027–2028 the US government would run some form of national AGI project, which he called "The Project."
+GPT-2 to GPT-4 was about 4.5–6 OOMs and took models from roughly preschool to smart-high-school level, in his analogy. He expected another 3–6 OOMs (best guess about 5) by the end of 2027, plus the step from chatbot to agent, which would bring "drop-in remote workers," including AI researchers. From there, millions of automated researchers could compress a decade of algorithmic progress into a year: an intelligence explosion.
 
-He was explicit about the uncertainty. The main risks he named were the "data wall," the running out of human-written text to train on, and the possibility that unhobbling would not go as far as he expected.
+The essay also projected a "trillion-dollar cluster": the largest training clusters growing about tenfold every two years, from about 1 gigawatt (GW) around 2026 to about 100 GW, more than 20% of US electricity production, by 2030. It argued that lab security and alignment were far behind, framed AI as a race with China, and predicted a US government AGI project by 2027–2028. The main risks he named were technical: the "data wall" of running out of human-written text, and the chance that unhobbling would not go as far as he expected.
 
-## 2. The compute numbers have held up
+## 2. How the 2024 numbers held up
 
-The quantitative core of the essay has done well (Figure 1).
+The quantitative core has done well (Figure 1).
 
-- **Training compute.** Epoch AI estimates that the compute used for frontier training runs has grown about 4.2× per year since 2018, a little faster than the 0.5 OOM per year he assumed (Epoch AI, 2025).
-- **Algorithms.** The best published estimate is that the compute needed for a given level of language-model performance halves about every eight months, about 2.8× per year (Ho et al., 2024). This is close to his number, but it is not an independent test, because it covers 2012–2023, the same period he extrapolated from. The leading labs no longer publish their gains.
-- **Clusters.** His table put the largest cluster at about one million H100-equivalent chips and 1 GW around 2026. Epoch AI's estimates in October 2026 put the two largest sites at about 1 GW each, and xAI's Colossus 2 was projected at about 1.4 million H100-equivalents in 2026 (Epoch AI, 2026).
+- **Training compute.** Epoch AI estimates that frontier training compute has grown about 4.2× per year since 2018, a little faster than he assumed (Epoch AI, 2025).
+- **Algorithms.** The compute needed for a given level of language-model performance halves about every eight months, about 2.8× per year (Ho et al., 2024). This is close to his number but not an independent test, because it covers 2012–2023, the period he extrapolated from.
+- **Clusters.** His table put the largest cluster at about one million H100-equivalent chips and 1 GW around 2026. Epoch AI's estimates in October 2026 put the two largest sites at about 1 GW each, and xAI's Colossus 2 was projected at about 1.4 million H100-equivalents (Epoch AI, 2026).
+- **Unhobbling.** Three months after the essay, OpenAI released o1, the first widely used reasoning model (OpenAI, 2024). The length of software tasks that AI agents can complete half of the time has since doubled every few months (Kwa et al., 2025). The data wall played out roughly as he described: bigger pretraining paid off less than before, and labs turned to reinforcement learning.
 
-Combining the measured rates for compute and algorithms gives about 4.3 OOMs over 2023–2027, inside his range of 3–6 but a little below his best guess of 5. That combination is my extrapolation, not a measurement.
+Combining the measured rates for compute and algorithms gives about 4.3 OOMs over 2023–2027, inside his range but a little below his best guess. That is my extrapolation, not a measurement.
 
 ![Two panels: cumulative effective compute since GPT-4 under the essay's assumptions and under measured trend rates, and the largest training cluster projected by the essay compared with Epoch AI estimates](/assets/img/blog/2026-12-05-sa-ooms.png){: style="width: 100%; height: auto;" data-zoomable="" }
 
 _**Figure 1.** (a) Effective compute above GPT-4 (2023) in orders of magnitude: the essay's best guess and range, and the measured rates for training compute (4.2× per year) and algorithmic efficiency (2.8× per year) extrapolated to 2027. (b) The largest training cluster in H100-equivalent chips: the essay's projection with its power estimates, and Epoch AI's estimates for mid-2024 and 2026. Figure by Daeha Kim, drawn from Aschenbrenner (2024), Epoch AI (2025, 2026) and Ho et al. (2024)._
 
-## 3. Unhobbling arrived quickly
+The money moved even faster. The essay projected about US\\$500 billion of AI investment worldwide in 2026; the four largest US cloud companies alone guided to about US\\$725–750 billion of capital spending (secondary reports of company guidance; Yahoo Finance, 2026a). Revenue was slower. The essay's milestone was one company earning US\\$100 billion a year from AI by about mid-2026; the letter itself now calls this "a bit too bullish," while noting that the combined revenue run rate of OpenAI and Anthropic has grown about 4.6× a year since 2024.
 
-The essay's most specific technical prediction was a "test-time compute overhang": models could do far more if they were allowed to think much longer before answering. His table translated tokens into human working time, from a few minutes of thought for a few hundred tokens to a workweek for hundreds of thousands.
-
-Three months later, OpenAI released o1, the first widely used reasoning model, which improved steadily as it was allowed to think longer (OpenAI, 2024). Since then, the length of software tasks that AI agents can complete half of the time has doubled about every seven months from 2019 to 2025 (Kwa et al., 2025), and even faster since 2024, as I described in the [scaling post]({% post_url 2026-10-29-ai-scaling-compute %}). The data wall also played out roughly as he described: making pretraining bigger paid off less than before, and the labs turned to reinforcement learning and longer reasoning.
-
-## 4. Money moved faster, revenue and use moved slower
-
-On investment, the essay looked extravagant in 2024 and conservative now (Figure 2). It projected about US\\$500 billion of AI investment worldwide in 2026; the four largest US cloud companies alone guided to about US\\$725–750 billion of capital spending for 2026 (secondary reports of company guidance; Yahoo Finance, 2026a), not all of it for AI. In 2024 the essay expected NVIDIA's data-center revenue to reach about US\\$25 billion a quarter soon; in the quarter ending July 2026 it was about US\\$89 billion (NVIDIA, 2026).
-
-Revenue is the weaker part. The essay's milestone was a single big tech company earning US\\$100 billion a year from AI by about mid-2026. By August 2026, OpenAI and Anthropic together had passed about US\\$105 billion of annualized revenue, according to press reports (Yahoo Finance, 2026b), so neither company had reached it alone. Revenue has grown fast, but spending has grown faster.
-
-The bigger gap is in how AI is used. Almost everyone has tried it, but work has not been rebuilt around it: AI assisted about 6.3% of US work hours in the second quarter of 2026 (FRED Blog, 2026), and about one in five US businesses used AI to produce goods or services in May 2026 (US Census Bureau, 2026). The essay acknowledged this in a footnote, noting that general-purpose technologies take time to diffuse, and expected agents to bypass the problem by being as easy to onboard as a new employee. So far, adoption looks more like the slow history of earlier office technologies that I described in the [demand post]({% post_url 2026-11-07-ai-demand-peak %}).
-
-Power is where the essay is furthest from official projections. It expected AI to need about 20% of US electricity production by 2028. The US Department of Energy's report from Lawrence Berkeley National Laboratory found that all data centers used about 4.4% of US electricity in 2023 and projected 6.7–12% by 2028 (Shehabi et al., 2024). Both are projections, and the official one could also prove too low, but the gap is large.
+Use and power are where the essay looks furthest off. AI assisted about 6.3% of US work hours in the second quarter of 2026 (FRED Blog, 2026), and about one in five US businesses used it to produce goods or services (US Census Bureau, 2026). The essay expected AI to need about 20% of US electricity by 2028; the US Department of Energy's report projects 6.7–12% for all data centers (Shehabi et al., 2024).
 
 ![Dot chart showing the ratio of observed or officially projected values to the essay's numbers for compute growth, algorithmic efficiency, cluster size, investment and power](/assets/img/blog/2026-12-05-sa-scorecard.png){: style="width: 100%; height: auto;" data-zoomable="" }
 
 _**Figure 2.** Ratio of the values measured by 2026 (blue), or officially projected (grey), to the numbers in the essay. A value of 1 means the essay was right. The investment figure compares the essay's worldwide AI investment with the capital spending of only four companies, much but not all of it for AI. *The algorithmic estimate covers 2012–2023 and is not independent of the essay. Figure by Daeha Kim, drawn from Aschenbrenner (2024), Epoch AI (2025, 2026), Ho et al. (2024), press reports of company guidance and Shehabi et al. (2024)._
 
-## 5. The rest cannot be checked yet
+## 3. The 2026 letter: the lines are bending upward
 
-The claims that matter most are still open. AGI by 2027 has one year left, and the evidence points both ways: agents now complete software tasks that take people many hours, but they are not yet drop-in remote workers. There has been no visible intelligence explosion. The US government has not created anything like "The Project"; the closest initiative is the Genesis Mission of November 2025, which directs the Department of Energy and its national laboratories to build an AI platform for science (White House, 2025). That is a research program, not a national AGI lab. On China, Chinese open-weight models such as DeepSeek have stayed closer to the frontier than the essay's emphasis on US labs' secrets implied.
+The letter's opening claim is that the straight lines held, and are now bending upward. Over the past five years, it says, effective compute grew about 10× a year, roughly 3× from hardware and 3× from algorithms, which matches the essay's 0.5 + 0.5 OOM. What is new is that the algorithmic line is accelerating, because AI models are now doing much of the work of AI research. This is the start of **recursive self-improvement (RSI)**, the intelligence explosion of the essay's second chapter.
 
-## 6. A few thoughts
+The evidence it offers comes mostly from inside the labs, especially Anthropic, which disclosed more in its IPO filing:
 
-**Why the numbers worked.** The essay's best predictions are the ones that depend on decisions to spend money: cluster size, capital spending, training compute. Once companies commit to building gigawatt data centers, these numbers become plans, not forecasts. The predictions that depend on the world responding, such as revenue, adoption and government action, have run slower. That pattern is familiar to anyone who works on infrastructure: building capacity is faster than changing how people use it.
+- At Anthropic, agents were logging about 19 hours of work for every hour a human researcher worked by late August 2026, up from about 0.2 in February. OpenAI reported a similar pattern.
+- Code shipped per researcher, flat for years, is said to be more than 45 times its 2024 level.
+- METR, an external evaluator with access to Anthropic's internal data, is quoted as estimating that Anthropic was improving its models on well-specified tasks at about twice its earlier rate, with most of the acceleration due to AI.
+- Researchers' own estimates of their speedup are much larger, but the letter notes that METR considers such self-assessments overestimates.
 
-**What is missing for a hydrologist.** The essay discusses power in detail, from natural gas to transformers, but it mentions cooling only in passing and does not mention water. A rough calculation shows why it should. A 10 GW campus, the essay's 2028 cluster, running all year uses about 88 TWh of electricity. With evaporative cooling at 2–3 liters per kWh, it would evaporate about 0.18–0.26 km³ of water a year on site, a continuous 6–8 m³/s, the flow of a sizable river. The power plants supplying it could consume as much again or more. These are my calculations, using the ranges summarized in my [post on AI's water and carbon footprints]({% post_url 2026-10-20-ai-water-carbon %}). Air-cooled or closed-loop sites would use far less on site. Either way, siting such clusters is a water-resources question as much as an energy one.
+From this, the letter estimates that overall AI progress is now running at 1.5–2 times its 2024–25 pace, up from about 5% faster in late 2025. Its central forecast is that 2027 will bring "three years of AI progress in one," with a modeled range of roughly 1.5–6 years, and a pace of perhaps 5–10 times by the end of 2027 (Figure 3a). It calls superhuman automated AI researchers by the end of 2027 "highly plausible" and expects superintelligence in 2028. The main brake it identifies is compute for experiments: AI can write fifty times more code, but the labs can run only about twice as many experiments.
 
-**Cautions.** The essay is a persuasive argument, not a peer-reviewed analysis, and it says so. Its trend lines are straight lines on a log scale, and such lines eventually bend. Its framing of AI as a race between the United States and China is a political choice that many researchers disagree with. Readers should also know that Aschenbrenner went on to found an investment fund focused on AI, also called Situational Awareness (Fortune, 2026), so he has a financial stake in how the AI build-out unfolds. Finally, this post grades only the parts that can be measured. The essay's main question, whether AI research itself can be automated, is still unanswered.
+## 4. Virtual departments and a trillion dollars
+
+The letter describes the next step as a shift from the "virtual intern," a single agent that works while you watch, to the "virtual department": hundreds of agents working for days or weeks under manager agents. It says such systems are already running inside the labs and expects them to spread to other knowledge work in 2027, following a pattern in which mathematics leads coding by six to nine months and coding leads other white-collar work by a year or more.
+
+On money, the forecast grows by an order of magnitude. In 2024, the essay's milestone was US\\$100 billion for one company. In 2026, the letter reports that Anthropic's revenue run rate rose from about US\\$1 billion at the start of 2025 to US\\$81 billion in October 2026, and forecasts that the leading labs together will exceed **US\\$1 trillion** of annualized revenue by the end of 2027, with anything from US\\$0.5 trillion to several trillion plausible (Figure 3b). By its account, the market expects US\\$120–200 billion for Anthropic.
+
+![Two panels: the letter's estimates of the pace of AI progress relative to the 2024-25 baseline, and AI lab revenue run rates with the essay's milestone and the letter's forecast](/assets/img/blog/2026-12-05-sa-letter.png){: style="width: 100%; height: auto;" data-zoomable="" }
+
+_**Figure 3.** (a) The letter's estimates of the pace of overall AI progress relative to 2024–25, including its forecast for 2027, and the METR estimate it quotes for one lab. (b) Revenue run rates reported in the essay and the letter, the essay's 2026 milestone, and the letter's forecast for the end of 2027, compared with the market view it cites. All values are as stated by the author; the ranges are his. Figure by Daeha Kim, drawn from Aschenbrenner (2024) and Situational Awareness LP (2026)._
+
+The most interesting argument, for me, is about adoption. The letter says **diffusion is overrated and intensification is underrated**. The average large company spends less than 0.1% of its operating costs on AI, and early adopters about 1%. The fund says it spends more than 10%, and at the labs, model use is said to be a majority of operating costs. The path to a trillion dollars, it argues, does not need everyone to adopt AI; it needs a relatively small number of heavy users running swarms of agents. If 50,000 people, about 0.03% of the US workforce, used AI the way it believes a typical Anthropic researcher does, about two million dollars of model use a month, that alone would be a trillion dollars a year.
+
+## 5. The risk has moved from technical to political
+
+In 2024, the risk to the forecast was technical: would scaling continue? The letter says the risk is now political. Very capable models raise the chance of a serious accident or misuse, followed by a crackdown: anything from state regulation to intermittent pauses, which it sees as the most likely path, or a total shutdown, to which it tentatively gives about 10%. It also discusses the backlash against data centers, including proposals in Texas to pause new permits until data centers pay for their own power and use closed-loop water systems. The letter considers these costs manageable compared with the cost of the chips.
+
+## 6. Side by side
+
+| | 2024 essay | 2026 letter |
+|---|---|---|
+| Engine | Scaling compute and algorithms, ~1 OOM a year | AI now accelerating algorithmic progress |
+| Main claim | AGI (automated AI researcher) by 2027 | Superhuman AI researchers by end-2027; superintelligence 2028 |
+| Pace | Trend pace until AGI | 1.5–2× now; ~3× in 2027 |
+| Revenue | US\\$100B for one company by ~2026 | Over US\\$1T for the labs by end-2027 |
+| Adoption | Agents onboarded like new hires | Intensification by heavy users, not broad diffusion |
+| Main risk | Data wall, technical limits | Accidents, regulation and backlash |
+| Main bottleneck | Power, chips | Compute for experiments, then power and chips |
+
+The timeline has not moved; if anything, it is firmer. What changed is the mechanism. In 2024 the argument was to trust the straight lines. In 2026 it is that the lines are about to curve, because AI is now part of the process that produces it.
+
+## 7. A few thoughts
+
+**Who is writing, and why.** The essay was written by a former researcher; the letter is written by a fund manager to his investors. The letter says the fund's value grew about tenfold in the first half of 2026, then fell 67% in July after AI stocks dropped, and that its largest private position is Anthropic. It also discloses a family tie to Anthropic's leadership. None of this makes the arguments wrong, but readers should keep it in mind, especially since much of the evidence comes from Anthropic.
+
+**The evidence is harder to check.** The 2024 essay rested on public trends that anyone can verify, and those mostly held. The 2026 letter rests largely on numbers reported by the labs themselves: agent hours, code shipped, internal surveys and unlabeled plots. Some may be very informative; few can be checked from outside. The letter also cites recent AI results in mathematics as evidence, which I have not been able to verify. The one external estimate it quotes, METR's, is the most valuable piece, and also the most modest: about a doubling, at one lab, on well-specified tasks.
+
+**Diffusion versus intensification.** In my [demand post]({% post_url 2026-11-07-ai-demand-peak %}), I argued that AI is spreading wide but shallow, with about 6% of work hours assisted. The letter accepts that picture and argues that it does not matter: revenue and progress can come from a few very heavy users. This is the real disagreement, and it is testable. If the labs pass a trillion dollars of revenue by the end of 2027 while most workplaces still use AI lightly, the letter will have been right about something important.
+
+**Water is still missing.** The 2024 essay discussed power in detail but did not mention water. The 2026 letter mentions it once, as a cost that moratorium proposals would impose. A rough calculation shows why it deserves more. A 10 GW campus, the essay's 2028 cluster, running all year uses about 88 TWh of electricity. With evaporative cooling at 2–3 liters per kWh, it would evaporate about 0.18–0.26 km³ of water a year on site, a continuous 6–8 m³/s, the flow of a sizable river, and the power plants supplying it could consume as much again or more. These are my calculations, using the ranges summarized in my [post on AI's water and carbon footprints]({% post_url 2026-10-20-ai-water-carbon %}). Closed-loop and air-cooled designs use far less water on site, which is exactly why local communities are starting to ask for them.
+
+**What to watch in 2027.** The letter itself concedes that either it or the market will look foolish in a year. Its forecasts are specific enough to check: lab revenue run rates, external measurements such as METR's, and whether "virtual departments" appear outside the labs. I plan to come back to them.
 
 **Questions to think about**
 
-1. The essay's best predictions were about decisions to spend money, and its weakest were about how fast people and institutions change. Is this a general rule for forecasting technology?
-2. Measured on exponential trends, "on track" can still mean years of difference. How would you decide in 2027 whether the essay's AGI prediction was right?
+1. The 2024 essay's best predictions were about decisions to spend money, and its weakest were about how fast people and institutions change. Does the 2026 letter's "intensification" argument avoid that weakness, or repeat it?
+2. Most of the letter's evidence for accelerating progress comes from the labs themselves. What kind of independent measurement would convince you?
 3. If gigawatt-scale data centers become common, which hydrological information would you want before approving one in your region?
 
 ---
 
-**한 줄 요약 (Korean summary).** OpenAI 출신의 Aschenbrenner는 2024년 6월에 낸 장문의 에세이에서 학습 연산량(연 0.5 OOM), 알고리즘 효율(연 0.5 OOM), 그리고 모델의 제약을 푸는 "언호블링"을 더해 2027년까지 AI 연구자 수준의 AGI가 등장할 가능성이 높다고 주장했다. 2026년 말 기준으로 연산 관련 수치는 대체로 맞았다: 최첨단 학습 연산량은 연 4.2배로 늘었고, 가장 큰 데이터센터는 그의 예측대로 약 1 GW에 이르렀으며, 2026년 빅테크 4개사의 설비투자는 그의 전망을 넘어섰다. 반면 AI 매출과 실제 업무 활용(미국 근로시간의 약 6%)은 예상보다 느렸고, 2028년 AI 전력 수요를 미국 전력의 20%로 본 전망은 공식 전망(데이터센터 전체 6.7–12%)보다 훨씬 높으며, AGI, 지능 폭발, 국가 주도 AGI 프로젝트 같은 핵심 주장은 아직 판단할 수 없다. 돈을 쓰는 결정에 달린 예측은 잘 맞고 사람과 제도의 변화에 달린 예측은 느렸다는 점, 그리고 그가 거의 다루지 않은 냉각수 문제(10 GW 단지면 현장에서만 초당 6–8톤 증발)는 물을 다루는 우리가 눈여겨볼 대목이다.
+**한 줄 요약 (Korean summary).** Aschenbrenner(2024)는 학습 연산량과 알고리즘 효율이 각각 해마다 약 0.5 OOM(약 3배)씩 늘어난다는 추세를 근거로, 2027년까지 AI 연구자 수준의 AGI가 나올 가능성이 높다고 주장했고, 2026년 말까지 연산량, 최대 클러스터 규모(약 1 GW), 투자 규모는 대체로 그 예측대로이거나 더 빨랐지만 매출, 실제 업무 활용(미국 근로시간의 약 6%), 전력 전망은 예측보다 느리거나 낮았다. 그가 세운 펀드의 2026년 11월 투자자 서한(Situational Awareness LP, 2026)은 이 추세가 이제 위로 휘기 시작했다고 보는데, AI가 AI 연구를 가속하는 재귀적 자기개선이 시작되어 현재 진보 속도가 2024–25년의 1.5–2배이며 2027년에는 "1년에 3년치" 진보가 일어나고 선두 AI 연구소들의 연환산 매출이 1조 달러를 넘을 것이라고 전망한다. 2024년 에세이가 누구나 검증할 수 있는 공개 추세에 기댔다면 2026년 서한은 주로 연구소 내부 수치에 기대고, 필자가 투자자에게 쓴 글이며 주요 투자처와 이해관계가 있다는 점도 감안해야 한다. 두 문서 모두 데이터센터의 물 문제는 거의 다루지 않는데, 10 GW 단지라면 증발 냉각만으로 초당 6–8 m³의 물이 필요하다는 점에서 수문학이 함께 고민해야 할 대목이다.
 
 ---
 
@@ -93,11 +122,11 @@ The claims that matter most are still open. AGI by 2027 has one year left, and t
 
 Aschenbrenner, L. (2024). _Situational Awareness: The Decade Ahead_. June 2024. [https://situational-awareness.ai/](https://situational-awareness.ai/)
 
+CNBC (2026). Report on Situational Awareness and Leopold Aschenbrenner's new AI bets. 16 November 2026. [https://www.cnbc.com/2026/11/16/situational-awareness-aschenbrenner-new-ai-bets.html](https://www.cnbc.com/2026/11/16/situational-awareness-aschenbrenner-new-ai-bets.html)
+
 Epoch AI (2025). Training compute growth is driven by larger clusters and longer training runs. 8 January 2025. [https://epoch.ai/data-insights/training-compute-decomposition](https://epoch.ai/data-insights/training-compute-decomposition)
 
 Epoch AI (2026). Data insight on the compute in the largest AI data centers, estimates as of 28 October 2026. [https://epoch.ai/data-insights/largest-data-center-compute](https://epoch.ai/data-insights/largest-data-center-compute)
-
-Fortune (2026). Report on Leopold Aschenbrenner's AI-focused investment fund. 5 March 2026. [https://fortune.com/2026/03/05/leopold-aschenbrenner-ai-hedge-fund-superintelligence-agi-power-companies-crypto-miners/](https://fortune.com/2026/03/05/leopold-aschenbrenner-ai-hedge-fund-superintelligence-agi-power-companies-crypto-miners/)
 
 FRED Blog (2026). Does generative AI save time at work? Federal Reserve Bank of St. Louis, August 2026. [https://fred.stlouisfed.org/blog/2026/08/does-generative-ai-save-time-at-work/](https://fred.stlouisfed.org/blog/2026/08/does-generative-ai-save-time-at-work/)
 
@@ -105,18 +134,14 @@ Ho, A., Besiroglu, T., Erdil, E., Owen, D., Rahman, R., Guo, Z. C., Atkinson, D.
 
 Kwa, T., West, B., Becker, J., Deng, A., Garcia, K., Hasin, M., et al. (2025). Measuring AI ability to complete long software tasks. _arXiv_, 2503.14499. [https://doi.org/10.48550/arXiv.2503.14499](https://doi.org/10.48550/arXiv.2503.14499)
 
-NVIDIA (2026). Financial results for the second quarter of fiscal 2027. [https://investor.nvidia.com/](https://investor.nvidia.com/)
-
 OpenAI (2024). Learning to reason with LLMs. 12 September 2024. [https://openai.com/index/learning-to-reason-with-llms/](https://openai.com/index/learning-to-reason-with-llms/)
 
 Shehabi, A., et al. (2024). _2024 United States Data Center Energy Usage Report_. Lawrence Berkeley National Laboratory. [https://doi.org/10.71468/P1WC7Q](https://doi.org/10.71468/P1WC7Q)
 
-US Census Bureau (2026). AI use among businesses. May 2026. [https://census.gov/library/stories/2026/05/ai-use-businesses.html](https://census.gov/library/stories/2026/05/ai-use-businesses.html)
+Situational Awareness LP (2026). _Letter 5, Q3 2026_. Investor letter, San Francisco, 24 November 2026.
 
-White House (2025). Launching the Genesis Mission. Executive Order 14363, 24 November 2025. [https://www.whitehouse.gov/presidential-actions/2025/11/launching-the-genesis-mission/](https://www.whitehouse.gov/presidential-actions/2025/11/launching-the-genesis-mission/)
+US Census Bureau (2026). AI use among businesses. May 2026. [https://census.gov/library/stories/2026/05/ai-use-businesses.html](https://census.gov/library/stories/2026/05/ai-use-businesses.html)
 
 Yahoo Finance (2026a). Report on the 2026 capital spending guidance of the largest cloud companies. [https://finance.yahoo.com/sectors/technology/articles/hyperscalers-hit-700-billion-2026-111243744.html](https://finance.yahoo.com/sectors/technology/articles/hyperscalers-hit-700-billion-2026-111243744.html)
 
-Yahoo Finance (2026b). Report on AI capital spending and AI company revenue. [https://finance.yahoo.com/technology/ai/articles/trillion-dollar-ai-capex-gap-140007152.html](https://finance.yahoo.com/technology/ai/articles/trillion-dollar-ai-capex-gap-140007152.html)
-
-_The figures are original. The Python scripts that produce them are available on GitHub: [Figure 1](https://github.com/daehakim-waterlab/daehakim-waterlab.github.io/blob/main/scripts/blog/2026-12-05-sa-ooms.py) and [Figure 2](https://github.com/daehakim-waterlab/daehakim-waterlab.github.io/blob/main/scripts/blog/2026-12-05-sa-scorecard.py)._
+_The figures are original. The Python scripts that produce them are available on GitHub: [Figure 1](https://github.com/daehakim-waterlab/daehakim-waterlab.github.io/blob/main/scripts/blog/2026-12-05-sa-ooms.py), [Figure 2](https://github.com/daehakim-waterlab/daehakim-waterlab.github.io/blob/main/scripts/blog/2026-12-05-sa-scorecard.py) and [Figure 3](https://github.com/daehakim-waterlab/daehakim-waterlab.github.io/blob/main/scripts/blog/2026-12-05-sa-letter.py)._
