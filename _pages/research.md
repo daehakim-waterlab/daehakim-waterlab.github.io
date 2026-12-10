@@ -81,4 +81,4 @@ Representative work
 
 - Kim, D., and Kim, E. (2024). Diverging estimates of future global wetland areas under warming scenarios. European Meteorological Society Annual Meeting 2024, Barcelona, Spain.
 - Lee, S., Kim, D., and Jang, S. H. (2026). Quantifying carbon sequestration capacity of potential wetland restoration in South Korea using a high-resolution dynamic vegetation model. European Geosciences Union General Assembly 2026, Vienna, Austria.
-- Kim, D., and Kim, E. (in revision). Influence of potential evaporation formulations on global wetland projections derived from a topo–climate index. _Journal of Hydrology_.
+- Kim, D., and Kim, E. (2027). Influence of atmospheric evaporative demand formulations on global wetland projections derived from a topo–climate index. _Journal of Hydrology_, 683, 136987. [doi:10.1016/j.jhydrol.2026.136987](https://doi.org/10.1016/j.jhydrol.2026.136987)
